@@ -1,0 +1,272 @@
+{
+  "portrait": "images/portrait-studio.jpg",
+  "bio_en": "Dina Jin Bae (b. 1988, Suncheon, South Korea) lives and works in London, UK.",
+  "bio_ko": "배진(1988년 대한민국 순천 출생)은 영국 런던을 기반으로 활동한다.",
+  "statement_en": "Before becoming an artist, I spent ten years developing cosmetics in South Korea, working with materials designed to alter the appearance and sensation of skin. In my paintings and installations, I return to these materials while suspending their intended function.\n\nLiving in Seoul, Paris, Saint Petersburg and London has made me attentive to the ways different cultural and industrial environments shape our relationship with the body, and how ideals of appearance become embedded in everyday gestures. I work with expired cosmetics, sheet masks and false eyelashes as materials that carry traces of touch, labour, consumption and deterioration.\n\nMy practice asks when care becomes a demand for transformation, and when adornment begins to erase the body it seeks to embellish. Rather than rejecting beauty, I work through its seductive qualities: luminosity, translucency, colour and texture. Through abstraction, I create surfaces in which these tensions can remain unresolved.",
+  "statement_ko": "제 작업은 신체와 산업 시스템 사이의 긴장을 탐구합니다. 피부를 위해 만들어진 재료를 추상회화 속에 다시 놓으며, 돌봄과 노동, 그리고 지워짐의 흔적을 따라갑니다. 10년간 화장품 처방 개발자로 일한 경험을 바탕으로, 광채와 침전 같은 기술적 언어를 작업에 가져옵니다. 이 언어들은 전 지구적 상품 순환 속에서 인간 주체가 지닌 연약함을 전하는 감정의 통로가 됩니다.\n\n서울, 파리, 상트페테르부르크, 런던을 오가며 살아온 경험은, 문화적 풍경이 몸과 외모의 표준화, 그리고 사회적 환경을 대하는 우리의 관계를 어떻게 만들어 가는지 더 예민하게 바라보게 했습니다. 저는 유통기한이 지난 시트 마스크나 버려진 인조 속눈썹처럼 금방 사라지는 사물을 자주 재료로 씁니다. 이 재료들에는 글로벌 공급망의 그림자와, 이상화된 여성성의 소비가 배어 있습니다.\n\n추상은 손길과 기억의 잔여를 붙잡아 둘 수 있게 해 줍니다. 저는 무언가가 결론 없이 머무를 수 있는, 겹겹이 쌓인 촉각적 표면을 만듭니다. 제 작업은 생산의 순환 속 잠시 멈춤을 탐구하며, 산업의 마찰과 몸의 취약함이 손에 잡히는 서사로 남도록 합니다.",
+  "cv": [
+    {
+      "title_en": "Education",
+      "title_ko": "학력",
+      "items": [
+        {
+          "year": "2024",
+          "text_en": "MA, Painting, Royal College of Art, London, UK",
+          "text_ko": "회화 석사, 영국 왕립예술학교(RCA), 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2012",
+          "text_en": "BA, French Language and Literature, Yonsei University, Seoul, KR",
+          "text_ko": "불어불문학 학사, 연세대학교, 서울, 한국",
+          "link": "",
+          "images": []
+        }
+      ]
+    },
+    {
+      "title_en": "Selected Exhibitions",
+      "title_ko": "주요 전시",
+      "items": [
+        {
+          "year": "2026",
+          "text_en": "(mean)while, St Marylebone Art Space, London, UK (curated by Woori Ko)",
+          "text_ko": "(mean)while, St Marylebone Art Space, 런던, 영국 (기획: Woori Ko)",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2026",
+          "text_en": "Gachi: Surroundings and Companions, Café 63 High St, London, UK (curated by 4482 sasapari)",
+          "text_ko": "Gachi: Surroundings and Companions, Café 63 High St, 런던, 영국 (기획: 4482 sasapari)",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2026",
+          "text_en": "Soft Witness: 50 Stories of Us, Roha Gallery, London, UK",
+          "text_ko": "Soft Witness: 50 Stories of Us, Roha Gallery, 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2025",
+          "text_en": "Durée Pure, Seager Gallery, London, UK",
+          "text_ko": "Durée Pure, Seager Gallery, 런던, 영국",
+          "link": "",
+          "images": [
+            {
+              "image": "images/archive/image-020.jpg"
+            },
+            {
+              "image": "images/archive/image-021.jpg"
+            },
+            {
+              "image": "images/archive/image-022.jpg"
+            },
+            {
+              "image": "images/archive/image-023.jpg"
+            },
+            {
+              "image": "images/archive/image-024.jpg"
+            }
+          ]
+        },
+        {
+          "year": "2025",
+          "text_en": "The Summer Days, Silian Gallery, London, UK",
+          "text_ko": "The Summer Days, Silian Gallery, 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2025",
+          "text_en": "Songs of Innocence and Experience, Galleria Brescia, Brescia, IT",
+          "text_ko": "Songs of Innocence and Experience, Galleria Brescia, 브레시아, 이탈리아",
+          "link": "",
+          "images": [
+            {
+              "image": "images/archive/image-015.jpg"
+            },
+            {
+              "image": "images/archive/image-016.jpg"
+            },
+            {
+              "image": "images/archive/image-017.jpg"
+            },
+            {
+              "image": "images/archive/image-018.jpg"
+            }
+          ]
+        },
+        {
+          "year": "2024",
+          "text_en": "423 Rumour Has It: What You Think You Know, Space Daon, Seoul, KR",
+          "text_ko": "423 Rumour Has It: What You Think You Know, Space Daon, 서울, 한국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2024",
+          "text_en": "K-Women, Kingston Museum, London, UK",
+          "text_ko": "K-Women, Kingston Museum, 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2024",
+          "text_en": "NOW 2024, Gerald Moore Gallery, London, UK",
+          "text_ko": "NOW 2024, Gerald Moore Gallery, 런던, 영국",
+          "link": "",
+          "images": [
+            {
+              "image": "images/archive/image-002.jpg"
+            },
+            {
+              "image": "images/archive/image-003.jpg"
+            },
+            {
+              "image": "images/archive/image-004.jpg"
+            },
+            {
+              "image": "images/archive/image-005.jpg"
+            },
+            {
+              "image": "images/archive/image-006.jpg"
+            },
+            {
+              "image": "images/archive/image-007.jpg"
+            }
+          ]
+        },
+        {
+          "year": "2024",
+          "text_en": "Tex-ture 2024, CICA Museum, Gimpo, KR",
+          "text_ko": "Tex-ture 2024, CICA 미술관, 김포, 한국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2024",
+          "text_en": "The Entranced Essence, RuptureXIBIT (+studio), London, UK",
+          "text_ko": "The Entranced Essence, RuptureXIBIT (+studio), 런던, 영국",
+          "link": "",
+          "images": [
+            {
+              "image": "images/archive/image-009.jpg"
+            },
+            {
+              "image": "images/archive/image-010.jpg"
+            },
+            {
+              "image": "images/archive/image-011.jpg"
+            },
+            {
+              "image": "images/archive/image-012.jpg"
+            },
+            {
+              "image": "images/archive/image-013.jpg"
+            }
+          ]
+        },
+        {
+          "year": "2024",
+          "text_en": "Things That Matter, AMP Gallery, London, UK",
+          "text_ko": "Things That Matter, AMP Gallery, 런던, 영국",
+          "link": "",
+          "images": []
+        }
+      ]
+    },
+    {
+      "title_en": "Talks and Recognition",
+      "title_ko": "강연 및 수상",
+      "items": [
+        {
+          "year": "2026",
+          "text_en": "[Artist talk](https://www.4482.co.uk/post/k-art-now-making-up-from-formula-to-stain) and [workshop](https://www.4482.co.uk/post/workshop-imprinted-light-of-the-year), as part of the exhibition Gachi: Surroundings and Companions, London, UK",
+          "text_ko": "[아티스트 토크](https://www.4482.co.uk/post/k-art-now-making-up-from-formula-to-stain) 및 [워크숍](https://www.4482.co.uk/post/workshop-imprinted-light-of-the-year), 전시 《Gachi: Surroundings and Companions》 연계 프로그램, 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2025",
+          "text_en": "Shortlisted for Clyde Hopkins mentorship award, London, UK",
+          "text_ko": "Clyde Hopkins 멘토십 어워드 최종 후보, 런던, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2024",
+          "text_en": "Artist talk and tutorials, University for the Creative Arts, Farnham, UK",
+          "text_ko": "아티스트 토크 및 튜토리얼, University for the Creative Arts, 판햄, 영국",
+          "link": "",
+          "images": []
+        },
+        {
+          "year": "2023",
+          "text_en": "Shortlisted, Sarabande Foundation Scholarship, London, UK",
+          "text_ko": "최종 후보, Sarabande Foundation 장학 프로그램, 런던, 영국",
+          "link": "",
+          "images": []
+        }
+      ]
+    },
+    {
+      "title_en": "Press",
+      "title_ko": "언론",
+      "items": [
+        {
+          "year": "2026",
+          "text_en": "Church Times (UK), 'Art review: (mean)while (St Marylebone Art Space)', December 2026",
+          "text_ko": "Church Times (영국), 'Art review: (mean)while (St Marylebone Art Space)', 2026년 12월",
+          "link": "https://www.churchtimes.co.uk/articles/2026/18-december/books-arts/art/art-review-mean-while-st-marylebone-art-space-st-marylebone-parish-church-london-nw1",
+          "images": []
+        },
+        {
+          "year": "2025",
+          "text_en": "Inside Art (Italy), 'Candido e carnale. La natura del colore in una mostra a Brescia', April 2025",
+          "text_ko": "Inside Art (이탈리아), 'Candido e carnale. La natura del colore in una mostra a Brescia', 2025년 4월",
+          "link": "https://insideart.eu/2025/04/02/candido-e-carnale-la-natura-del-colore-in-una-mostra-a-brescia/",
+          "images": []
+        },
+        {
+          "year": "2025",
+          "text_en": "Kingston Courier (UK), 'Watch: Kingston Museum Celebrates Korean Female Artists', April 2025",
+          "text_ko": "Kingston Courier (영국), 'Watch: Kingston Museum Celebrates Korean Female Artists', 2025년 4월",
+          "link": "",
+          "images": []
+        }
+      ]
+    },
+    {
+      "title_en": "Publications",
+      "title_ko": "출판",
+      "items": [
+        {
+          "year": "2025",
+          "text_en": "Featured artist, 'Soft Witness: 50 Artists, 50 Stories' by Neal Yang",
+          "text_ko": "참여 작가, 『Soft Witness: 50 Artists, 50 Stories』, Neal Yang",
+          "link": "https://www.amazon.co.uk/dp/B0FG1JPK8H",
+          "images": []
+        },
+        {
+          "year": "2024",
+          "text_en": "Artists and Their Tools, Sarah Larby (V&A collection)",
+          "text_ko": "Artists and Their Tools, Sarah Larby (V&A 소장)",
+          "link": "",
+          "images": []
+        }
+      ]
+    }
+  ],
+  "tools_image": "images/tools-sarah-larby.jpg",
+  "tools_text_en": "For me, makeup brushes and sponges feel like an extension of the body.\n\nThey start as artificial, mass-produced objects, but through use, these tools interact with sensitive parts of the body. So they're highly effective at delivering smooth, even pigment.\n\nOver time, as my makeup brushes wear down, I recycle them into my art practice, giving them new life beyond their intended function.",
+  "tools_text_ko": "제게 메이크업 브러시와 스펀지는 몸의 연장처럼 느껴집니다.\n\n처음에는 대량생산된 인공적인 물건이지만, 쓰이는 동안 몸의 예민한 부분과 맞닿습니다. 그래서 안료를 매끄럽고 고르게 전하는 데 아주 뛰어나지요.\n\n시간이 지나 브러시가 닳으면, 저는 그것을 작업에 다시 가져와 원래의 쓰임을 넘어선 새로운 생명을 줍니다.",
+  "tools_credit_en": "Photography by Sarah Larby, from Artists & Their Tools (V&A collection)",
+  "tools_credit_ko": "사진: Sarah Larby, 『Artists & Their Tools』 (V&A 소장)",
+  "tools_note_en": "Dina Jin Bae's studio.",
+  "tools_note_ko": "배진의 스튜디오.",
+  "biography_en": "Dina Jin Bae (b. 1988, Suncheon, South Korea) is a London-based artist working across painting and installation. Drawing on a decade of experience in cosmetic formulation and having lived in Seoul, Paris, Saint Petersburg and London, she explores the relationships between beauty, the body and industrial systems. Her practice incorporates cosmetics, sheet masks and false eyelashes into layered, tactile surfaces. She received her MA in Painting from the Royal College of Art in 2024. Her work has been exhibited in the UK, South Korea and Italy, including at Kingston Museum and Gerald Moore Gallery."
+}

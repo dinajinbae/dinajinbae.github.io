@@ -1,0 +1,99 @@
+# Pages CMS (https://pagescms.org) — the editing screen for this website.
+media:
+  input: images
+  output: images
+
+content:
+  - name: works
+    label: "Works 작품"
+    type: file
+    path: content/works.json
+    format: json
+    fields:
+      - name: sections
+        label: "Works sub-menus 서브메뉴 (drag to reorder 드래그로 순서 변경)"
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Web address part 주소용 이름 (lowercase, no spaces, e.g. 2027)", type: string, required: true }
+          - { name: menu_en, label: "Menu name (EN)", type: string, required: true }
+          - { name: collect_recent, label: "Auto-collect works ticked 'Recent' 최근작 자동 모음", type: boolean }
+          - { name: text_en, label: "Series text (EN, optional)", type: text }
+          - name: works
+            label: "Works in this menu 이 메뉴의 작품"
+            type: object
+            list: true
+            fields:
+              - { name: image, label: "Main image 대표 이미지", type: image, required: true }
+              - name: more_images
+                label: "More images (details, views) 추가 이미지"
+                type: object
+                list: true
+                fields:
+                  - { name: image, label: "Image", type: image }
+              - { name: title_en, label: "Title (EN)", type: string }
+              - { name: year, label: "Year 연도", type: string }
+              - { name: medium_en, label: "Medium (EN)", type: string }
+              - { name: size, label: "Size 크기 (e.g. 40 × 50 cm)", type: string }
+              - { name: recent, label: "Show in Recent works / Home 최근작·홈에 표시", type: boolean }
+
+  - name: bio
+    label: "Bio & CV 소개·CV"
+    type: file
+    path: content/bio.json
+    format: json
+    fields:
+      - { name: portrait, label: "Portrait photo 작가 사진", type: image }
+      - { name: bio_en, label: "Short bio (EN)", type: text }
+      - { name: statement_en, label: "Statement (EN) — blank line = new paragraph", type: text }
+      - { name: tools_image, label: "Tools photo (below CV) 도구 사진", type: image }
+      - { name: tools_text_en, label: "Tools text (EN) — blank line = new paragraph", type: text }
+      - { name: tools_note_en, label: "Line under the quote (EN)", type: string }
+      - { name: tools_credit_en, label: "Photo credit (EN)", type: string }
+      - name: cv
+        label: "CV sections CV 항목"
+        type: object
+        list: true
+        fields:
+          - { name: title_en, label: "Section title (EN)", type: string }
+          - name: items
+            label: "Entries 내용"
+            type: object
+            list: true
+            fields:
+              - { name: year, label: "Year 연도", type: string }
+              - { name: text_en, label: "Text (EN) — link part of it: [words](https://...)", type: string }
+              - { name: link, label: "Link for the whole line 줄 전체 링크 (optional)", type: string }
+              - name: images
+                label: "Installation views 설치 전경 (optional)"
+                type: object
+                list: true
+                fields:
+                  - { name: image, label: "Image", type: image }
+                  - { name: caption, label: "Caption 캡션", type: string }
+
+  - name: site
+    label: "Settings 설정 (Home, contact, CV PDF)"
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: name_en, label: "Name (EN)", type: string }
+      - { name: email, label: "Email", type: string }
+      - { name: instagram, label: "Instagram handle (without @)", type: string }
+      - { name: cv_pdf_url_en, label: "CV PDF link — English (Google Doc export link)", type: string }
+      - { name: cv_pdf_url_ko, label: "CV PDF link — Korean (Google Doc export link)", type: string }
+      - { name: contact_form_key, label: "Web3Forms access key (contact form)", type: string }
+      - name: home
+        label: "Home 첫 화면"
+        type: object
+        fields:
+          - { name: use_recent_works, label: "Use 'Recent' works instead of slides below 최근작 자동 사용", type: boolean }
+          - { name: interval_seconds, label: "Seconds per image 넘김 시간(초)", type: number }
+          - name: slides
+            label: "Slides (installation views etc.) 슬라이드"
+            type: object
+            list: true
+            fields:
+              - { name: image, label: "Image", type: image }
+              - { name: caption_en, label: "Caption (EN)", type: string }

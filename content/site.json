@@ -1,0 +1,38 @@
+{
+  "name_en": "Dina Jin Bae",
+  "name_ko": "배진",
+  "email": "dinajinbae@gmail.com",
+  "instagram": "dinajinbae",
+  "contact_form_key": "4ddcb454-e380-4e16-9b0e-38f196a25c6a",
+  "cv_pdf_url_en": "https://docs.google.com/document/d/1Ob4P7t5Kc1TAxieDAYfet2E00KuIRCvTXZIHX_IpuME/export?format=pdf",
+  "cv_pdf_url_ko": "https://docs.google.com/document/d/1X45PWtRF11tPyyNy6jPxzazsqKJc3EoBhItZycm1Z8M/export?format=pdf",
+  "home": {
+    "use_recent_works": false,
+    "interval_seconds": 10,
+    "slides": [
+      {
+        "image": "images/hero/veil.webp",
+        "caption_en": "Uncovered Veil, 2026 (detail)",
+        "fit": "contain"
+      },
+      {
+        "image": "images/hero/beach.webp",
+        "caption_en": "The Veil Still Remembers I, 2025 — Diamond Beach, Iceland",
+        "fit": "contain"
+      },
+      {
+        "image": "images/hero/adrift.webp",
+        "caption_en": "Adrift in Motion, 2026 (detail)",
+        "fit": "contain"
+      }
+    ]
+  },
+  "studio_images": [
+    "images/studio/studio-01.webp",
+    "images/studio/studio-02.webp",
+    "images/studio/studio-03.webp",
+    "images/studio/studio-04.webp",
+    "images/studio/studio-05.webp",
+    "images/studio/studio-06.webp"
+  ]
+}

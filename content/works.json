@@ -1,0 +1,635 @@
+{
+  "sections": [
+    {
+      "slug": "recent",
+      "menu_en": "Recent works",
+      "works": [
+        {
+          "image": "images/archive/image-078.jpg",
+          "more_images": [],
+          "title_en": "Uncovered Veil",
+          "year": "2026",
+          "medium_en": "Sheet masks, resin, fibreglass, acrylic, gauze, lipstick, foundation, eyeshadow, powder and marble dust",
+          "size": "63 × 53 cm",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/image-078.webp"
+        },
+        {
+          "image": "images/archive/image-079.jpeg",
+          "more_images": [
+            {
+              "image": "images/archive/image-080.jpeg"
+            },
+            {
+              "image": "images/archive/image-081.jpeg"
+            }
+          ],
+          "title_en": "Through Gradual Ruin",
+          "year": "2026",
+          "medium_en": "Sheet masks, pigment, wax and oil on canvas",
+          "size": "41 × 50 cm",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/image-079.webp"
+        },
+        {
+          "image": "images/archive/image-082.jpg",
+          "more_images": [],
+          "title_en": "Abyss and Gesture",
+          "year": "2026",
+          "medium_en": "Oil and wax on paper",
+          "size": "42 × 32 cm",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/image-082.webp"
+        },
+        {
+          "image": "images/archive/image-083.jpg",
+          "more_images": [],
+          "title_en": "The Face That Is Not",
+          "year": "2025–26",
+          "medium_en": "Sheet masks, latex sponges, false eyelashes, pigment, oil and wax on wood panel",
+          "size": "40 × 60 cm (unframed); 46.5 × 64.5 cm (framed)",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/image-083.webp"
+        },
+        {
+          "image": "images/archive/image-084.jpg",
+          "more_images": [],
+          "title_en": "A Drifting Roar",
+          "year": "2026",
+          "medium_en": "Oil and wax on paper",
+          "size": "42 × 32 cm",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/image-084.webp"
+        },
+        {
+          "image": "images/final/adrift-in-motion-1.webp",
+          "more_images": [
+            {
+              "image": "images/final/adrift-in-motion-2.webp"
+            }
+          ],
+          "title_en": "Adrift in Motion",
+          "year": "2026",
+          "medium_en": "False eyelashes, pigment, wax and oil on wood panel",
+          "size": "30 × 40 × 2.6 cm",
+          "note_en": "",
+          "group": "2026",
+          "thumbnail": "images/thumbs/adrift-in-motion-1.webp"
+        },
+        {
+          "image": "images/archive/image-063.jpg",
+          "more_images": [],
+          "title_en": "The Veil Still Remembers I",
+          "year": "2025",
+          "medium_en": "Eyeshadow, lipstick, powder, thread, silicone, resin, wax and acrylic on sheet mask",
+          "size": "Dimensions variable",
+          "note_en": "Installation view, Diamond Beach, Iceland, 2025",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-063.webp"
+        },
+        {
+          "image": "images/archive/image-064.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-065.jpg"
+            },
+            {
+              "image": "images/archive/image-066.jpg"
+            }
+          ],
+          "title_en": "The Veil Still Remembers II",
+          "year": "2025",
+          "medium_en": "Eyeshadow, lipstick, powder, thread, silicone, resin, wax and acrylic on sheet mask",
+          "size": "60 × 45 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-064.webp"
+        },
+        {
+          "image": "images/archive/image-067.jpg",
+          "more_images": [],
+          "title_en": "Even Times Grow Old",
+          "year": "2025",
+          "medium_en": "Oil, pigment, wax and quartz powder on canvas",
+          "size": "40 × 40 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-067.webp"
+        },
+        {
+          "image": "images/final/the-mirror-groomed-tree-1.webp",
+          "more_images": [],
+          "title_en": "The Mirror-Groomed Tree",
+          "year": "2025",
+          "medium_en": "Pigment, oil and acrylic on canvas",
+          "size": "40 × 30 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/the-mirror-groomed-tree-1.webp"
+        },
+        {
+          "image": "images/archive/image-069.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-070.jpg"
+            },
+            {
+              "image": "images/archive/image-071.jpg"
+            }
+          ],
+          "title_en": "Unborn Worlds",
+          "year": "2025",
+          "medium_en": "Pigment, wax, oil and quartz powder on linen",
+          "size": "53 × 66 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-069.webp"
+        },
+        {
+          "image": "images/archive/image-072.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-073.jpg"
+            }
+          ],
+          "title_en": "When the Surface Senses the Nearing Touch",
+          "year": "2025",
+          "medium_en": "Sheet mask, oil, pigment and wax on linen",
+          "size": "30 × 40 × 4 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-072.webp"
+        },
+        {
+          "image": "images/final/the-chair-of-melancholy-1.webp",
+          "more_images": [],
+          "title_en": "The Chair of Melancholy",
+          "year": "2025",
+          "medium_en": "Oil pastel on gessoed paper",
+          "size": "21 × 29.7 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/the-chair-of-melancholy-1.webp"
+        },
+        {
+          "image": "images/archive/image-075.jpeg",
+          "more_images": [],
+          "title_en": "The Anatomy of Smoothness",
+          "year": "2025",
+          "medium_en": "Pigment, oil and acrylic on canvas",
+          "size": "40 × 30 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-075.webp"
+        },
+        {
+          "image": "images/archive/image-076.jpeg",
+          "more_images": [],
+          "title_en": "Palace or Valley",
+          "year": "2025",
+          "medium_en": "Oil pastel on gessoed paper",
+          "size": "21 × 29.7 cm",
+          "note_en": "",
+          "group": "2025",
+          "thumbnail": "images/thumbs/image-076.webp"
+        }
+      ]
+    },
+    {
+      "slug": "past",
+      "menu_en": "Past works",
+      "works": [
+        {
+          "image": "images/archive/image-048.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-049.jpg"
+            }
+          ],
+          "title_en": "It Is Not a Name in June",
+          "year": "2024",
+          "medium_en": "Oil, pigments, marble dust and sheet mask on linen",
+          "size": "180 × 270 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-048.webp"
+        },
+        {
+          "image": "images/archive/image-050.jpg",
+          "more_images": [],
+          "title_en": "Make Up on Void",
+          "year": "2024",
+          "medium_en": "Pigment, oil, wax and acrylic on canvas",
+          "size": "80 × 66 cm each (80 × 132 cm overall)",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-050.webp"
+        },
+        {
+          "image": "images/archive/image-051.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-052.jpeg"
+            }
+          ],
+          "title_en": "The Complex Solution to a Simple Problem",
+          "year": "2024",
+          "medium_en": "Pigment, oil, marble dust and wax on canvas",
+          "size": "162 × 130 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-051.webp"
+        },
+        {
+          "image": "images/archive/image-053.jpg",
+          "more_images": [],
+          "title_en": "To Stretch a Weave",
+          "year": "2024",
+          "medium_en": "Sheet mask, pigment and oil on linen",
+          "size": "40 × 30 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-053.webp"
+        },
+        {
+          "image": "images/archive/image-054.jpg",
+          "more_images": [],
+          "title_en": "Guided by Leaning",
+          "year": "2024",
+          "medium_en": "Oil, pigments and wax on linen mounted on wood",
+          "size": "20 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-054.webp"
+        },
+        {
+          "image": "images/archive/image-055.jpg",
+          "more_images": [],
+          "title_en": "Seen Yet Uncomprehended",
+          "year": "2024",
+          "medium_en": "Oil, pigments and acrylic on canvas",
+          "size": "60 × 80 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-055.webp"
+        },
+        {
+          "image": "images/archive/image-056.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-057.jpg"
+            },
+            {
+              "image": "images/archive/image-058.jpg"
+            }
+          ],
+          "title_en": "Appendage of the Soul",
+          "year": "2024",
+          "medium_en": "Pigment, oil, marble dust and wax on canvas",
+          "size": "162 × 130 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-056.webp"
+        },
+        {
+          "image": "images/final/unplayed-poem-1.webp",
+          "more_images": [
+            {
+              "image": "images/final/unplayed-poem-2.webp"
+            }
+          ],
+          "title_en": "Unplayed Poem",
+          "year": "2024",
+          "medium_en": "Pigment and oil on unstretched linen",
+          "size": "90 × 35 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/unplayed-poem-1.webp"
+        },
+        {
+          "image": "images/archive/image-061.jpeg",
+          "more_images": [],
+          "title_en": "Anatomy of Unfolding and Fluttering",
+          "year": "2024",
+          "medium_en": "Oil, pigments and wax on linen",
+          "size": "102 × 100 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-061.webp"
+        },
+        {
+          "image": "images/archive/image-044.jpeg",
+          "more_images": [],
+          "title_en": "Errant Shadows",
+          "year": "2023",
+          "medium_en": "Oil and acrylic on unstretched canvas",
+          "size": "118 × 160 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-044.webp"
+        },
+        {
+          "image": "images/archive/image-045.jpeg",
+          "more_images": [],
+          "title_en": "The Seer",
+          "year": "2024",
+          "medium_en": "Oil, pigments and wax on canvas",
+          "size": "91.5 × 91.5 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-045.webp"
+        },
+        {
+          "image": "images/final/trotula-1.webp",
+          "more_images": [],
+          "title_en": "Trotula",
+          "year": "2024",
+          "medium_en": "Pigments, oil and wax on linen mounted on wood",
+          "size": "22 × 50 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/trotula-1.webp"
+        },
+        {
+          "image": "images/archive/image-047.jpg",
+          "more_images": [],
+          "title_en": "No Makeup Makeup Look",
+          "year": "2024",
+          "medium_en": "Pigments, oil, wax and expired cosmetics on aluminium",
+          "size": "20 × 20 cm",
+          "note_en": "",
+          "group": "2024",
+          "thumbnail": "images/thumbs/image-047.webp"
+        },
+        {
+          "image": "images/archive/image-031.jpg",
+          "more_images": [],
+          "title_en": "Elegance Is Learned",
+          "year": "2023",
+          "medium_en": "Oil on linen and vinyl",
+          "size": "152 × 185 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-031.webp"
+        },
+        {
+          "image": "images/archive/image-032.jpg",
+          "more_images": [],
+          "title_en": "Couldn't Have Them Deify Us",
+          "year": "2023",
+          "medium_en": "Oil on linen and vinyl, acrylic with insulation coating paint, resin, lipsticks and plastic box",
+          "size": "180 × 176 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-032.webp"
+        },
+        {
+          "image": "images/archive/image-034.jpg",
+          "more_images": [],
+          "title_en": "Blending Breaking Bending",
+          "year": "2022",
+          "medium_en": "Left: oil on linen, 61 × 73 cm; centre: acrylic on silk paper in artist's frame, 140 × 100 cm; right: gouache on paper, 29 × 21 cm",
+          "size": "",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-034.webp"
+        },
+        {
+          "image": "images/final/b-b-b-1.webp",
+          "more_images": [],
+          "title_en": "B.B.B",
+          "year": "2022",
+          "medium_en": "Oil on linen",
+          "size": "61 × 73 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/b-b-b-1.webp"
+        },
+        {
+          "image": "images/archive/image-035.jpg",
+          "more_images": [],
+          "title_en": "Wallpaper",
+          "year": "2022",
+          "medium_en": "Gouache on paper",
+          "size": "29 × 21 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-035.webp"
+        },
+        {
+          "image": "images/archive/image-037.jpg",
+          "more_images": [],
+          "title_en": "Je M’en Fous",
+          "year": "2022",
+          "medium_en": "Oil on canvas",
+          "size": "30 × 40 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-037.webp"
+        },
+        {
+          "image": "images/archive/image-038.jpg",
+          "more_images": [
+            {
+              "image": "images/archive/image-039.jpg"
+            },
+            {
+              "image": "images/archive/image-040.jpeg"
+            }
+          ],
+          "title_en": "Hyper Circulation",
+          "year": "2022",
+          "medium_en": "Oil on linen",
+          "size": "left: 20 × 20 cm; right: 24.5 × 33.5 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-038.webp"
+        },
+        {
+          "image": "images/archive/image-041.jpg",
+          "more_images": [],
+          "title_en": "Dance or Fire",
+          "year": "2022",
+          "medium_en": "Oil on linen",
+          "size": "33.5 × 24.5 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-041.webp"
+        },
+        {
+          "image": "images/archive/image-042.jpg",
+          "more_images": [],
+          "title_en": "Shadow Works",
+          "year": "2021",
+          "medium_en": "Wood, wire and acrylic on burlap",
+          "size": "155 × 179 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-042.webp"
+        },
+        {
+          "image": "images/archive/image-030.jpg",
+          "more_images": [],
+          "title_en": "Crown Shyness",
+          "year": "2021",
+          "medium_en": "Acrylic on wood, tape-wrapped wires, latex and curly willow",
+          "size": "73 × 61 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/image-030.webp"
+        },
+        {
+          "image": "images/final/mirrorscope.webp",
+          "more_images": [],
+          "title_en": "Mirrorscope",
+          "year": "2023",
+          "medium_en": "Watercolour on paper",
+          "size": "29.7 × 21 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/mirrorscope.webp"
+        },
+        {
+          "image": "images/final/down-to-earth.webp",
+          "more_images": [],
+          "title_en": "Down to Earth",
+          "year": "2021",
+          "medium_en": "Oil on linen",
+          "size": "73 × 61 cm",
+          "note_en": "",
+          "group": "–2023",
+          "thumbnail": "images/thumbs/down-to-earth.webp"
+        }
+      ]
+    },
+    {
+      "slug": "slowly-as-if-walking",
+      "menu_en": "Slowly As If Walking (2022)",
+      "works": [
+        {
+          "image": "images/archive/image-088.jpg",
+          "more_images": [],
+          "title_en": "Slowly, as if walking",
+          "year": "2022",
+          "medium_en": "Foundation and lipstick on vinyl and tree branches",
+          "size": "130 × 215 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-088.webp"
+        },
+        {
+          "image": "images/archive/image-089.jpg",
+          "more_images": [],
+          "title_en": "Installation view of Slowly, as if walking",
+          "year": "2022",
+          "medium_en": "Foundation, makeup base and lipstick on vinyl and tree branches",
+          "size": "160 × 385 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-089.webp"
+        },
+        {
+          "image": "images/archive/image-090.jpg",
+          "more_images": [],
+          "title_en": "Installation view of Slowly, as if walking",
+          "year": "2022",
+          "medium_en": "Foundation and lipstick on vinyl, tree branches and lipstick in mirror",
+          "size": "85 × 109 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-090.webp"
+        },
+        {
+          "image": "images/archive/image-091.jpg",
+          "more_images": [],
+          "title_en": "The Effortless Effect",
+          "year": "2022",
+          "medium_en": "Resin, lipstick, face powder, lip gloss and LED bulbs",
+          "size": "2.5–8 × 0.6–1 cm each",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-091.webp"
+        },
+        {
+          "image": "images/archive/image-092.jpg",
+          "more_images": [],
+          "title_en": "Fascinating Eyes",
+          "year": "2022",
+          "medium_en": "Acrylic and masking tape on aluminium, lipstick on vinyl",
+          "size": "30 × 42 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-092.webp"
+        }
+      ]
+    },
+    {
+      "slug": "triangular-point",
+      "menu_en": "Triangular Point (2023)",
+      "works": [
+        {
+          "image": "images/archive/image-094.jpg",
+          "more_images": [],
+          "title_en": "Installation view of Triangular Point",
+          "year": "2023",
+          "medium_en": "",
+          "size": "",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-094.webp"
+        },
+        {
+          "image": "images/archive/image-095.jpg",
+          "more_images": [],
+          "title_en": "Perfectly Imperfect",
+          "year": "2023",
+          "medium_en": "Anthurium in frame, 45 × 30 cm; ink on paper, resin, tree branches, clear file case, foundation and colour spray on vinyl, and masking tape",
+          "size": "46 × 37 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-095.webp"
+        },
+        {
+          "image": "images/archive/image-096.jpg",
+          "more_images": [],
+          "title_en": "Gliding Language",
+          "year": "2023",
+          "medium_en": "Ink on paper, plants, resin, lipstick, clear file case, masking tape and foundation on vinyl",
+          "size": "46 × 58 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-096.webp"
+        },
+        {
+          "image": "images/archive/image-097.jpg",
+          "more_images": [],
+          "title_en": "Neoteny",
+          "year": "2023",
+          "medium_en": "Acrylic on polypropylene",
+          "size": "1,080 × 70 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-097.webp"
+        },
+        {
+          "image": "images/archive/image-098.jpg",
+          "more_images": [],
+          "title_en": "Detail of Neoteny",
+          "year": "2023",
+          "medium_en": "Acrylic on polypropylene, 1,480 × 70 cm; ink on paper, plants, resin, lipstick and plastic folder",
+          "size": "21 × 32 cm",
+          "note_en": "",
+          "thumbnail": "images/thumbs/image-098.webp"
+        }
+      ]
+    }
+  ],
+  "selected_titles": [
+    "Uncovered Veil",
+    "The Veil Still Remembers I",
+    "The Veil Still Remembers II",
+    "The Face That Is Not",
+    "Through Gradual Ruin",
+    "Adrift in Motion",
+    "It Is Not a Name in June",
+    "Couldn't Have Them Deify Us",
+    "Make Up on Void",
+    "Slowly, as if walking"
+  ]
+}
