@@ -189,3 +189,10 @@ html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
 .bio-downloads .portfolio-compact{margin-top:10px;text-align:center;}
 .bio-downloads .portfolio-compact .btn{background:#f1f1f1;border-color:#d8d8d8;margin-top:0;}
 @media(max-width:700px){.home .slide:nth-child(1) img.contain{max-width:94%;}.bio-downloads .btns{gap:6px}.bio-downloads .btns .btn{font-size:11px;padding:7px 9px;}}
+
+/* December portfolio update */
+.wordmark{font-size:clamp(19px,2.1vw,27px);font-weight:750;letter-spacing:.12em}
+.home-selected{padding-top:48px;padding-bottom:28px}.home-selected h2{font-size:22px;font-weight:500;margin:0 0 28px}.home-work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}.home-work{padding:0;text-align:left;min-width:0;cursor:zoom-in}.home-work img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:white}.home-work span{display:block;margin-top:10px;font-size:14px;font-style:italic}.home-all{display:inline-block;margin-top:32px;border-bottom:1px solid var(--line);font-size:14px}
+.cv-row .x button.exhibition-link{display:inline;padding:0;margin:0;font:inherit;color:inherit;border:0;text-decoration:underline dotted #873c68;text-underline-offset:4px;text-decoration-thickness:1px;text-align:left}.cv-row .x button.exhibition-link span{color:#873c68;font-size:.85em}.cv-row .x button.exhibition-link:hover{color:#873c68}
+.studio-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}.studio-grid img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:white}
+@media(max-width:700px){.wordmark{font-size:21px}.home-selected{padding-top:32px}.home-work-grid{grid-template-columns:1fr;gap:30px}.home-work img{aspect-ratio:auto;max-height:75svh}.studio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.site-footer .footer-social{margin-left:auto}}

@@ -47,7 +47,7 @@
     const view = { "": home, bio, works, contact, exhibitions, studio }[r.page];
     main.innerHTML = view ? view(r) : `<section class="page"><p class="empty">${t("notFound")}</p></section>`;
     main.firstElementChild && main.firstElementChild.classList.add("fade");
-    if (r.page === "" ) startSlides();
+    if (r.page === "" ) { startSlides(); bindHomeWorks(); }
     if (r.page === "contact") bindForm();
     closeMobile();
     window.scrollTo(0, 0);
@@ -70,7 +70,7 @@
       `<a href="${href("works")}">${t("works")}</a><div class="sub">` +
       sections().map(s => `<a href="${href("works", s.slug)}">${esc(L(s, "menu"))}</a>`).join("") +
       `</div><a href="${href("exhibitions")}">Exhibitions</a><a href="${href("studio")}">Studio Notes</a><a href="${href("contact")}">${t("contact")}</a>`;
-    $("#footer-text").textContent = `© ${new Date().getFullYear()} ${D.site.name_en}. All rights reserved.` + (r.page === "studio" ? " Artworks © Dina Jin Bae. Photographs © their respective copyright holders. No reproduction or distribution without permission." : "");
+    $("#footer-text").textContent = `© ${new Date().getFullYear()} ${D.site.name_en}. All rights reserved.`;
   }
   function closeMobile() { $("#mobile-menu").hidden = true; $(".menu-btn").setAttribute("aria-expanded", "false"); document.body.style.overflow = ""; }
   $(".menu-btn").addEventListener("click", () => {
@@ -98,8 +98,13 @@
     return `<section class="home" data-interval="${(h.interval_seconds || 5) * 1000}">` +
       slides.map((s, i) => `<div class="slide${i ? "" : " on"}"><img class="${s.fit === "contain" ? "contain" : ""}" src="${esc(img(s.src))}" alt="${esc(s.cap || L(D.site, "name"))}" ${i ? 'loading="lazy"' : ""}><span class="cap">${esc(s.cap)}</span></div>`).join("") +
       (slides.length > 1 ? `<div class="dots"><button class="hero-prev" aria-label="Previous slide">‹</button>${slides.map((_, i) => `<button aria-label="Slide ${i + 1}" class="${i ? "" : "on"}"></button>`).join("")}<button class="hero-next" aria-label="Next slide">›</button><button class="hero-pause" aria-label="Pause slideshow">Pause</button></div>` : "") +
-      `</section>`;
+      `</section>` + homeWorks();
   }
+  function homeSelected() { return sectionWorks(sections()[0]).slice(0,6); }
+  function homeWorks() {
+    return `<section class="page home-selected"><h2>Selected Works</h2><div class="home-work-grid">${homeSelected().map((w,i)=>`<button type="button" class="home-work" data-i="${i}"><img src="${esc(img(w.image))}" alt="${esc(L(w,"title"))}" loading="lazy"><span>${esc(L(w,"title"))}${w.year ? ", " + esc(w.year) : ""}</span></button>`).join("")}</div><a class="home-all" href="${href("works","selected")}">View all selected works ↗</a></section>`;
+  }
+  function bindHomeWorks() { const items=homeSelected().map(w=>({src:w.image,cap:caption(w),w})); document.querySelectorAll(".home-work").forEach(b=>b.onclick=()=>openLB(items,+b.dataset.i)); }
   function startSlides() {
     const root = $(".home"); if (!root) return;
     const sl = [...root.querySelectorAll(".slide")], dots = [...root.querySelectorAll(".dots button:not(.hero-prev):not(.hero-next):not(.hero-pause)")];
@@ -137,7 +142,7 @@
 
   function bio() {
     const b = D.bio, s = D.site;
-    const cvBtns = [[s.cv_pdf_url_en || "cv-en.pdf", "Download CV — English"], [s.cv_pdf_url_ko || "cv-ko.pdf", "Download CV — Korean"]].map(([u, l]) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${l} ↓</a>`).join("");
+    const cvBtns = [[s.cv_pdf_url_en || "cv-en.pdf", "Download CV — English"], [s.cv_pdf_url_ko || "cv-ko.pdf", "CV 다운로드 - Korean"]].map(([u, l]) => `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${l} ↓</a>`).join("");
     const paras = L(b, "statement").split(/\n\s*\n/).filter(Boolean).map((p, i) => {
       if (i) return `<p>${esc(p)}</p>`;
       const m = p.match(/^(.+?[.。!?](?:\s|$))([\s\S]*)$/); // first sentence in bold
@@ -156,8 +161,15 @@
         // [words](https://...) inside the text become underlined links; otherwise "link" wraps the whole entry
         let body = esc(raw).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="ul" href="${u}" target="_blank" rel="noopener">${a}</a>`);
         if (it.link && !/\]\(https?:/.test(raw)) body = `<a class="ul" href="${esc(it.link)}" target="_blank" rel="noopener">${body}</a>`;
+        const exhibition = L(sec,"title") === "Selected Exhibitions";
+        if (imgs.length && exhibition) {
+          const split = raw.indexOf(",");
+          const title = split < 0 ? raw : raw.slice(0,split);
+          const rest = split < 0 ? "" : raw.slice(split);
+          body = `<button type="button" class="more exhibition-link" data-s="${si}" data-i="${ii}" aria-label="Installation view: ${esc(title)}">${esc(title)} <span aria-hidden="true">↗</span></button>${esc(rest)}`;
+        }
         return `<div class="cv-row"><span class="y">${esc(it.year)}</span><span class="x">${body}` +
-          (imgs.length ? `<button class="more" data-s="${si}" data-i="${ii}">${t("view")} ↗</button>` : "") +
+          (imgs.length && !exhibition ? `<button class="more" data-s="${si}" data-i="${ii}">${t("view")} ↗</button>` : "") +
           `</span></div>`;
       }).join("") + `</div></div>`).join("");
     setTimeout(() => document.querySelectorAll("button.more").forEach(btn => btn.addEventListener("click", () => {
